@@ -35,7 +35,7 @@ src/
     └── tasks.ts             # Mock task data
 ⚙️ Setup & Installation
 1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/ts-day1-task-analyzer.git
+git clone https://github.com/KARTHIKEYAN124/ts-day1-task-analyzer.git
 cd ts-day1-task-analyzer
 2️⃣ Install dependencies
 npm install
